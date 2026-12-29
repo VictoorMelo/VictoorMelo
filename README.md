@@ -4,7 +4,7 @@
 
 <div>
   <img height="160" src="https://github-stats-extended.vercel.app/api?username=VictoorMelo&show_icons=true&theme=radical" />
-  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=VictoorMelo&layout=compact&theme=radical" />
+  
 </div>
 
 <br>
